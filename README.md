@@ -4,6 +4,8 @@
 
 ## 安装
 
+如果配置仓库已包含本插件，克隆后即可使用，无需单独安装。
+
 [下载仓库 ZIP](https://github.com/SilveryFlow/obsidian-git-config-sync/archive/refs/heads/main.zip) 并解压。将根目录中的 `main.js` 和 `manifest.json` 放入当前笔记库的 `.obsidian/plugins/git-config-sync/` 目录。在第三方插件列表刷新并启用 Git Config Sync。
 
 ## 接入配置仓库
@@ -16,7 +18,7 @@
 
 启动、返回前台和联网时检查同步。前台默认每 5 分钟同步一次，每 10 秒检查文件变化，检测到变化后等待 30 秒。可在设置里修改间隔或立即同步。应用挂起时不保证执行。部分设置和插件需要重新加载 Obsidian 才能生效。
 
-同步常用核心设置、主题、CSS 片段、插件安装文件和部分插件设置。排除工作区、缓存、本插件和大多数插件私有数据。准确范围见 main.js 中的 safe。请在配置仓库的 .gitignore 中加入 /plugins/git-config-sync/。
+同步常用核心设置、主题、CSS 片段、插件安装文件和部分插件设置。排除工作区、缓存、本插件和大多数插件私有数据。准确范围见 main.js 中的 safe。如需随配置仓库分发本插件，可直接提交 `plugins/git-config-sync/` 下的 `main.js` 和 `manifest.json`，忽略其余文件和备份。
 
 ## 开发与测试
 
