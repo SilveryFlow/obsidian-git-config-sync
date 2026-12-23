@@ -1,0 +1,1 @@
+{"id":"git-config-sync","name":"Git Config Sync","version":"1.0.0","minAppVersion":"1.11.4","description":"独立同步配置仓库，支持本机 Git 与手机 GitHub API。","author":"Local","isDesktopOnly":false}
