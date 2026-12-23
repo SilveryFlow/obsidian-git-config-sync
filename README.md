@@ -4,11 +4,11 @@
 
 ## 安装
 
-从 Releases 下载 git-config-sync-1.0.0.zip，解压到当前库的配置目录下的 plugins 文件夹。确认路径为 .obsidian/plugins/git-config-sync/main.js，同级应有 manifest.json。在第三方插件列表刷新并启用 Git Config Sync。
+[下载仓库 ZIP](https://github.com/SilveryFlow/obsidian-git-config-sync/archive/refs/heads/main.zip) 并解压。将根目录中的 `main.js` 和 `manifest.json` 放入当前笔记库的 `.obsidian/plugins/git-config-sync/` 目录。在第三方插件列表刷新并启用 Git Config Sync。
 
 ## 接入配置仓库
 
-- 桌面端已有独立 Git 配置仓库时，自动使用其 origin 和 main 分支。请先配置好本机 Git 认证，并关闭旧的配置同步钩子。
+- 桌面端已有独立 Git 配置仓库时，自动使用其 origin 和 main 分支。请先配置好本机 Git 认证。
 - 手机或没有独立 Git 仓库的桌面端，填写 GitHub 仓库 owner/repo 和仅限该仓库的 Contents 读写令牌。令牌存入 Obsidian 密钥存储。仓库必须已有 main 分支。
 - 只连接可信仓库。同步范围包含可执行的第三方插件代码。首次同步前请备份配置。若已有同名不同内容的文件，请先核对差异。API 模式下可连续点击两次恢复来应用远端版本，覆盖前的文件保存在插件目录的 backups 下。
 
